@@ -1,0 +1,11 @@
+service:
+  php:
+      build: .
+      ports:
+        -"8000:8000"
+      dependens_on:
+        - mysql
+  mysql:
+      image: mysql:8.0
+    
+
